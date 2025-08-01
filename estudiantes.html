@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudiantes</title>
+    <style>
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+        }
+
+        table {
+            margin-top: 20px;
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Lista de Estudiantes</h1>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="estudiantes.html">Estudiantes</a></li>
+            <li><a href="#">Administradores</a></li>
+            <li><a href="#">Acerca de</a></li>
+        </ul>
+    </nav>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Correo</th>
+                <th>Carrera</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ana López</td>
+                <td>21</td>
+                <td>ana.lopez@email.com</td>
+                <td>Ingeniería</td>
+            </tr>
+            <tr>
+                <td>Carlos Pérez</td>
+                <td>22</td>
+                <td>carlos.perez@email.com</td>
+                <td>Derecho</td>
+            </tr>
+            <tr>
+                <td>Lucía Torres</td>
+                <td>20</td>
+                <td>lucia.torres@email.com</td>
+                <td>Medicina</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
